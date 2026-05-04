@@ -51,14 +51,14 @@ pip install numpy pandas
 
 **Python script:**
 ```
-python assignment1.py
+python app.py
 ```
 
 **Jupyter Notebook:**
 ```
-jupyter notebook assignment1.ipynb
+jupyter notebook app.ipynb
 ```
-Or open `assignment1.ipynb` directly in VS Code or upload to Google Colab.
+Or open `app.ipynb` directly in VS Code or upload to Google Colab.
 
 ---
 
